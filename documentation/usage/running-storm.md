@@ -14,37 +14,12 @@ categories: [Use Storm]
 
 Storm takes [many languages]({{ '/documentation/background/languages.html' | relative_url }}) as input. For some of these formats, domain-specific information is available and domain-specific properties are of key importance. Others are generic and require more flexibility in terms of options. As a result, there are several binaries that are each dedicated to a specific portion of the input languages. The following table gives an overview of the available executables, the targets that need to be built when compiling [Storm from source]({{ '/documentation/obtain-storm/build.html#build-step' | relative_url }}) and the documentation for each executable.
 
-<table class="table table-striped table-hover">
-  <thead>
-    <tr class="bg-primary"><td>input language(s)</td><td>executable</td><td>make target</td><td>Documentation</td></tr>
-  </thead>
-  <tbody>
-    <tr>
-        <td><a href="{{ '/documentation/background/languages.html#prism' | relative_url }}">PRISM</a>, <a href="{{ '/documentation/background/languages.html#jani' | relative_url }}">JANI</a>, <a href="{{ '/documentation/background/languages.html#explicit' | relative_url }}">explicit</a></td>
-        <td>storm</td>
-        <td>storm-cli</td>
-        <td><a href="running-storm.html#running-storm-on-prism-jani-or-explicit-input">Running Storm on PRISM, JANI or explicit input</a></td>
-    </tr>
-    <tr>
-        <td><a href="{{ '/documentation/background/languages.html#prism' | relative_url }}">PRISM</a>, <a href="{{ '/documentation/background/languages.html#jani' | relative_url }}">JANI</a>, <a href="{{ '/documentation/background/languages.html#explicit' | relative_url }}">explicit</a></td>
-        <td>storm-pars</td>
-        <td>storm-pars-cli</td>
-        <td><a href="{{ '/documentation/usage/running-storm-on-parametric-models.html' | relative_url }}">Running Storm on parametric models</a></td>
-    </tr>
-    <tr>
-        <td><a href="{{ '/documentation/background/languages.html#dfts' | relative_url }}">DFTs</a>
-        </td><td>storm-dft</td>
-        <td>storm-dft-cli</td>
-        <td><a href="running-storm-on-dfts.html">Running Storm on DFTs</a></td>
-    </tr>
-    <tr>
-        <td><a href="{{ '/documentation/background/languages.html#gspns' | relative_url }}">GSPNs</a></td>
-        <td>storm-gspn</td>
-        <td>storm-gspn-cli</td>
-        <td><a href="running-storm.html#running-storm-on-gspns">Running Storm on GSPNs</a></td>
-    </tr>
-  </tbody>
-</table>
+| Input language(s) | Executable | Make target | Documentation |
+|---|---|---|---|
+| [PRISM]({{ '/documentation/background/languages.html#prism' | relative_url }}), [JANI]({{ '/documentation/background/languages.html#jani' | relative_url }}), [explicit]({{ '/documentation/background/languages.html#explicit' | relative_url }}) | `storm` | `storm-cli` | [Running Storm on PRISM, JANI or explicit input](#running-storm-on-prism-jani-or-explicit-input) |
+| [PRISM]({{ '/documentation/background/languages.html#prism' | relative_url }}), [JANI]({{ '/documentation/background/languages.html#jani' | relative_url }}), [explicit]({{ '/documentation/background/languages.html#explicit' | relative_url }}) | `storm-pars` | `storm-pars-cli` | [Running Storm on parametric models]({{ '/documentation/usage/running-storm-on-parametric-models.html' | relative_url }}) |
+| [DFTs]({{ '/documentation/background/languages.html#dfts' | relative_url }}) | `storm-dft` | `storm-dft-cli` | [Running Storm on DFTs]({{ '/documentation/usage/running-storm-on-dfts.html' | relative_url }}) |
+| [GSPNs]({{ '/documentation/background/languages.html#gspns' | relative_url }}) | `storm-gspn` | `storm-gspn-cli` | [Running Storm on GSPNs](#running-storm-on-gspns) |
 
 Consequently, our guide on how to run Storm is structured accordingly. For every executable we illustrate the usage by one (or more) example(s).
 
