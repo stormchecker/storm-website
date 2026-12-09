@@ -15,6 +15,9 @@ Storm takes properties in a format that can be described as an "extended subset"
 {:.alert .alert-info}
 For DFTs, GSPNs and probabilistic programs, domain-specific properties can be given. For this, we refer to the guide on how to [run Storm]({{ '/documentation/usage/running-storm.html' | relative_url }}){:.alert-link} on those inputs.
 
+{:.alert .alert-info}
+Not every property is supported for every model type, engine and value type. The [supported functionality overview]({{ '/documentation/usage/supported.html' | relative_url }}){:.alert-link} lists which combinations are supported.
+
 ## Identifying States
 
 Storm allows to identify sets of states by either labels or via the symbolic variables describing the model. Note that it depends on the [input language]({{ '/documentation/background/languages.html' | relative_url }}) which of these two ways are enabled. For example, for explicit models, there are no symbolic variables and therefore only labels can be used. For PRISM and JANI input, both labels and expressions over model variables are valid. Finally, the expression `true` can be used to describe the set of all states.

@@ -24,6 +24,8 @@ After you have obtained Storm, you need to make sure that your input model has t
 If your model indeed does, then the next thing is to have the model available in an [input language]({{ '/documentation/background/languages.html' | relative_url }}) of Storm. If you don't have such a model yet, you need to first model the system you are interested in or transcribe it from a different input format.
 
 However, the input model is only "half" of the input you need to provide, the other "half" being the property you want to verify. Please consult our [guide to properties]({{ '/documentation/background/properties.html' | relative_url }}) for details on how to specify them.
+Whether a property is supported for your model type depends on the engine and the value type used.
+Check the [supported functionality overview]({{ '/documentation/usage/supported.html' | relative_url }}) for details.
 
 An extensive list of example models and properties is available at the [Quantitative Verification Benchmark Set](https://qcomp.org/benchmarks).
 
