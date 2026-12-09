@@ -2,7 +2,7 @@
 title: Runtime Troubleshooting
 layout: default
 documentation: true
-category_weight: 4
+category_weight: 5
 categories: [Use Storm]
 ---
 
