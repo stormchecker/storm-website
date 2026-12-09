@@ -25,7 +25,7 @@ For each of the three main groups we provide the support for the four main model
 - [Markov automata (MA)]({{ '/documentation/background/models.html#markov-automata-mas' | relative_url }})
 
 For each model type we provide a table listing the support.
-The rows represent the different types of [properties]({{ '/documentation/background/properties.html' | relative_url }}), the columns correspond to the different [engines]({{ '/documentation/background/engines.html' | relative_url }}) in Storm: [sparse]({{ '/documentation/background/engines.html#sparse' | relative_url }}), [hybrid]({{ '/documentation/background/engines.html#hybrid' | relative_url }}), [dd]({{ '/documentation/background/engines.html#dd' | relative_url }}) and dd-to-sparse.
+The rows represent the different types of [properties]({{ '/documentation/background/properties.html' | relative_url }}), the columns correspond to the different [engines]({{ '/documentation/background/engines.html' | relative_url }}) in Storm: [sparse]({{ '/documentation/background/engines.html#sparse' | relative_url }}), [hybrid]({{ '/documentation/background/engines.html#hybrid' | relative_url }}), [dd]({{ '/documentation/background/engines.html#dd' | relative_url }}) and [dd-to-sparse]({{ '/documentation/background/engines.html#dd-to-sparse' | relative_url }}).
 
 Each cell shows for which value types the property is supported:
 

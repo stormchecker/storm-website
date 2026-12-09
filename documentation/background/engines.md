@@ -63,6 +63,22 @@ The hybrid engine tries to combine the [sparse](#sparse) and [dd](#dd) engines. 
 - model is not too large
 - model is structured (for example symmetrical)
 
+## DD-to-Sparse
+
+The dd-to-sparse engine builds the model using DDs, just like the [dd](#dd) and [hybrid](#hybrid) engines. Afterwards, the complete model is translated into an explicit representation and model checking is performed entirely by the [sparse](#sparse) engine. This combines the efficient model building of DDs for structured models with the full feature set of the sparse engine.
+
+**Select**: `--engine dd-to-sparse` or `-e dd-to-sparse`
+
+**Characteristics**:
+- model building is fast and memory-efficient if the model is structured in some way
+- translation from DDs to sparse matrices requires the sparse model to fit into memory
+- numerical computations tend to be fast
+
+**Advisable if**:
+- model building with the sparse engine is slow, but the resulting model fits into memory
+- model is structured (for example symmetrical)
+- the query needs features only available in the sparse engine
+
 ## Exploration
 
 All engines so far have the requirement that a representation of the model needs to be built prior to model checking. This can be prohibitive for some models and may be unnecessary as fragments of the model may already allow for an answer (within a given precision) to a query. The exploration engine is based on the ideas of applying techniques from *machine learning* {% cite BCCFKKPU14 %}. Intuitively, it tries to explore the parts of the system on-the-fly that contribute most to the model checking result.
