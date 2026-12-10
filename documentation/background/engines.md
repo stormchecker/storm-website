@@ -10,7 +10,7 @@ categories: [Background]
 
 {% include includes/toc.html %}
 
-As with so many things, there is no one-size-fits-all in probabilistic model checking. Generally, it depends on the characteristics of the input model, which of the model checking approaches works best (for example in terms of time or memory requirements). Therefore, established model checkers provide a range of different *engines* that pursue different approaches to solve the same problem. In practice, the functionality of the engines is typically incomparable, that is there may be features that an engine can solve that another one cannot and vice versa. In the following, we give a brief intuitive overview on the engines provided by Storm. We also indicate how to select them, in which cases certain engines are well-suited and which major restrictions exist.
+As with so many things, there is no one-size-fits-all in probabilistic model checking. Generally, it depends on the characteristics of the input model, which of the model checking approaches works best (for example in terms of time or memory requirements). Therefore, established model checkers provide a range of different *engines* that pursue different approaches to solve the same problem. In practice, the functionality of the engines is typically incomparable, that is there may be features that an engine can solve that another one cannot and vice versa. In the following, we give a brief intuitive overview on the engines provided by Storm. We also indicate how to select them, in which cases certain engines are well-suited and which major restrictions exist. A detailed overview of which model types and properties each engine supports is given in the [supported functionality overview]({{ '/documentation/usage/supported.html' | relative_url }}).
 
 ## Sparse
 
@@ -62,6 +62,22 @@ The hybrid engine tries to combine the [sparse](#sparse) and [dd](#dd) engines. 
 **Advisable if**:
 - model is not too large
 - model is structured (for example symmetrical)
+
+## DD-to-Sparse
+
+The dd-to-sparse engine builds the model using DDs, just like the [dd](#dd) and [hybrid](#hybrid) engines. Afterwards, the complete model is translated into an explicit representation and model checking is performed entirely by the [sparse](#sparse) engine. This combines the efficient model building of DDs for structured models with the full feature set of the sparse engine.
+
+**Select**: `--engine dd-to-sparse` or `-e dd-to-sparse`
+
+**Characteristics**:
+- model building is fast and memory-efficient if the model is structured in some way
+- translation from DDs to sparse matrices requires the sparse model to fit into memory
+- numerical computations tend to be fast
+
+**Advisable if**:
+- model building with the sparse engine is slow, but the resulting model fits into memory
+- model is structured (for example symmetrical)
+- the query needs features only available in the sparse engine
 
 ## Exploration
 

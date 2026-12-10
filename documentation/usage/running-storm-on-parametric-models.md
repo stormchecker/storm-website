@@ -2,7 +2,7 @@
 title: Running Storm on Parametric Models
 layout: default
 documentation: true
-category_weight: 3
+category_weight: 4
 categories: [Use Storm]
 ---
 
@@ -10,7 +10,7 @@ categories: [Use Storm]
 
 {% include includes/toc.html %}
 
-Many model descriptions contain constants which may be specified only by an interval of possible values. We refer to these constants as parameters. Such parametric models are supported by the binary `storm-pars`. A gentle overview is given in {% cite JJK22 %}.
+Many model descriptions contain constants which may be specified only by an interval of possible values. We refer to these constants as parameters. Such parametric models are supported by the binary `storm-pars`. A gentle overview is given in {% cite JJK22 %}. Which model types, properties and engines support parametric models is listed in the [supported functionality overview]({{ '/documentation/usage/supported.html#parametric' | relative_url }}).
 
 Overall, for parametric systems, various questions (henceforth: queries) relating to model checking can be asked. These different queries are supported by different engines in `storm-pars`: We refer to this as the mode -- and the mode must always be specified.
 
