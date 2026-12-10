@@ -41,6 +41,8 @@ Each cell shows for which value types the property is supported:
 Engines without support for any property are omitted from a table and listed below it.
 Model types without support for any engine are listed without a table.
 
+Functionality not covered by these tables, such as additional engines, model types and domain-specific inputs, is described at the [end of this page](#further-functionality).
+
 
 ## Floating point and exact
 
@@ -308,3 +310,14 @@ Not supported by any engine.
 Considered value types: interval (`I`), exact interval (`EI`).
 
 Not supported by any engine.
+
+## Further functionality
+
+The tables above only cover the main model types and the engines which build the complete model.
+Storm offers further functionality which is not part of this overview:
+
+- **Further engines** such as the [exploration engine]({{ '/documentation/background/engines.html#exploration' | relative_url }}) and the [abstraction-refinement engine]({{ '/documentation/background/engines.html#abstraction-refinement' | relative_url }}) do not build the complete model beforehand. Both engines only support discrete-time models and reachability properties.
+- **Parametric models** are analyzed with the dedicated binary `storm-pars`. Besides computing solution functions as listed in the tables above, it provides further analyses such as feasibility, verification, region partitioning and monotonicity analysis, see [running Storm on parametric models]({{ '/documentation/usage/running-storm-on-parametric-models.html' | relative_url }}).
+- **Partially observable MDPs (POMDPs)** are analyzed with the dedicated binary `storm-pomdp`.
+- **Dynamic fault trees (DFTs)** are analyzed with the dedicated binary `storm-dft`, see [running Storm on DFTs]({{ '/documentation/usage/running-storm-on-dfts.html' | relative_url }}).
+- **Generalized stochastic Petri nets (GSPNs)** are analyzed with the dedicated binary `storm-gspn`, see [running Storm on GSPNs]({{ '/documentation/usage/running-storm.html#running-storm-on-gspns' | relative_url }}).
