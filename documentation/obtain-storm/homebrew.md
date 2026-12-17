@@ -16,7 +16,13 @@ On macOS, you can use [homebrew](https://brew.sh/){:target="_blank"}, the "missi
 Once you have installed Homebrew, you need to make Homebrew aware of how to install Storm. In brew-speak, you need to *tap* the Storm Homebrew formulas
 
 ```console
-$ brew tap moves-rwth/storm
+$ brew tap stormchecker/stormchecker
+```
+
+Since this is a third-party tap, you then need to tell Homebrew that you [trust it](https://docs.brew.sh/Tap-Trust){:target="_blank"}:
+
+```console
+$ brew trust --tap stormchecker/stormchecker
 ```
 
 Then, installing Storm is as easy as
